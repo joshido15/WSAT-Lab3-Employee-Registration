@@ -44,15 +44,15 @@ button, input, select, textarea { font: inherit; }
     height: 100%;
     object-fit: cover;
     object-position: center 42%;
-    opacity: .58;
+    opacity: .88;
 }
 .hero-overlay {
     position: absolute;
     z-index: -1;
     inset: 0;
     background:
-        linear-gradient(90deg, rgba(244,248,255,.96) 0%, rgba(244,248,255,.78) 42%, rgba(244,248,255,.22) 100%),
-        linear-gradient(180deg, rgba(237,243,253,.06) 0%, rgba(237,243,253,.22) 48%, #f5f7fb 100%);
+        linear-gradient(90deg, rgba(244,248,255,.72) 0%, rgba(244,248,255,.48) 43%, rgba(244,248,255,.12) 100%),
+        linear-gradient(180deg, rgba(237,243,253,.02) 0%, rgba(237,243,253,.06) 58%, #f5f7fb 100%);
 }
 .hero-copy { position: relative; z-index: 1; max-width: 610px; }
 .hero-kicker {
