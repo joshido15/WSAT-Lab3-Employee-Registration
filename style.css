@@ -52,7 +52,7 @@ button, input, select, textarea { font: inherit; }
     inset: 0;
     background: transparent;
 }
-.hero-copy { position: relative; z-index: 1; max-width: 610px; }
+.hero-copy { position: relative; z-index: 1; max-width: 610px; transform: translateY(22px); }
 .hero-kicker {
     display: inline-flex;
     align-items: center;
