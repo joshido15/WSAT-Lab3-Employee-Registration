@@ -50,7 +50,13 @@ button, input, select, textarea { font: inherit; }
     position: absolute;
     z-index: -1;
     inset: 0;
-    background: transparent;
+    background: linear-gradient(
+        180deg,
+        transparent 76%,
+        rgba(245, 247, 251, .10) 88%,
+        rgba(245, 247, 251, .42) 96%,
+        #f5f7fb 100%
+    );
 }
 .hero-copy { position: relative; z-index: 1; max-width: 610px; }
 .hero-kicker {
@@ -65,7 +71,8 @@ button, input, select, textarea { font: inherit; }
 }
 h1, h2 { font-family: "Manrope", sans-serif; letter-spacing: -.045em; }
 h1 { margin: 0 0 16px; color: #172d4c; font-size: clamp(2rem, 4vw, 3.05rem); font-weight: 800; line-height: 1.12; }
-h1 span { color: #4169c5; }
+h1 .heading-line { display: block; }
+h1 .heading-accent { color: #4169c5; }
 .page-description { max-width: 430px; margin: 0; color: #586b86; font-size: .94rem; line-height: 1.75; }
 .hero-meta { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 25px; color: #4c6388; font-size: .76rem; font-weight: 600; }
 .hero-meta span { display: inline-flex; align-items: center; gap: 7px; }
